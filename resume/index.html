@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Resume · Leonardo Horiba, Software Engineer</title>
+  <meta name="description" content="Resume of Leonardo Horiba, a software engineer in Rio de Janeiro working on Java and Spring Boot backends and LLM agents in fintech." />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#faf6f0" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#1d1a24" media="(prefers-color-scheme: dark)" />
+  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="canonical" href="https://leonardohoriba.github.io/resume/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Leonardo Horiba" />
+  <meta property="og:title" content="Resume · Leonardo Horiba, Software Engineer" />
+  <meta property="og:description" content="Resume of Leonardo Horiba, a software engineer in Rio de Janeiro working on Java and Spring Boot backends and LLM agents in fintech." />
+  <meta property="og:locale" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta property="og:url" content="https://leonardohoriba.github.io/resume/" />
+  <meta property="og:image" content="https://leonardohoriba.github.io/og.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="“hi, i&#39;m leo. software engineer - portfolio”, over a low-poly 3D illustration of Leonardo Horiba&#39;s room: a desk with a computer and shelves, a chair, and a window onto Rio de Janeiro." />
+  <meta name="twitter:image:alt" content="“hi, i&#39;m leo. software engineer - portfolio”, over a low-poly 3D illustration of Leonardo Horiba&#39;s room: a desk with a computer and shelves, a chair, and a window onto Rio de Janeiro." />
+  <link rel="preload" href="/assets/inter-latin-wght-normal-Dx4kXJAl.woff2" as="font" type="font/woff2" crossorigin />
+  <style>
+@font-face {
+font-family: "Inter Variable";
+font-style: normal;
+font-display: swap;
+font-weight: 100 900;
+src: url("/assets/inter-latin-wght-normal-Dx4kXJAl.woff2") format("woff2");
+}
+@font-face {
+font-family: "Inter Fallback";
+src:
+local("Arial"), local("ArialMT"), local("Liberation Sans"), local("LiberationSans"),
+local("Arimo"), local("Arimo-Regular");
+font-weight: 1 549;
+size-adjust: 106.8%;
+ascent-override: 90.71%;
+descent-override: 22.59%;
+line-gap-override: 0%;
+}
+@font-face {
+font-family: "Inter Fallback";
+src:
+local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"),
+local("LiberationSans-Bold"), local("Arimo Bold"), local("Arimo-Bold");
+font-weight: 550 1000;
+size-adjust: 101.6%;
+ascent-override: 95.35%;
+descent-override: 23.74%;
+line-gap-override: 0%;
+}
+:root {
+color-scheme: light dark;
+--font: "Inter Variable", "Inter", "Inter Fallback", Arial, sans-serif;
+--bg: #faf6f0;
+--ink: #2b2230;
+--ink-muted: #5e5262;
+--accent: #a3402a;
+--rule: #ddd0c1;
+}
+@media (prefers-color-scheme: dark) {
+:root {
+--bg: #1d1a24;
+--ink: #f4eee7;
+--ink-muted: #c0b6c4;
+--accent: #f2906f;
+--rule: #3d3546;
+}
+}
+*,
+*::before,
+*::after {
+box-sizing: border-box;
+}
+html {
+-webkit-text-size-adjust: 100%;
+text-size-adjust: 100%;
+}
+body {
+margin: 0;
+font-family: var(--font);
+font-size: 1rem;
+line-height: 1.55;
+color: var(--ink);
+background: var(--bg);
+-webkit-font-smoothing: antialiased;
+-moz-osx-font-smoothing: grayscale;
+}
+a {
+color: var(--accent);
+text-decoration-thickness: 1px;
+text-underline-offset: 0.18em;
+}
+a:hover {
+text-decoration-thickness: 2px;
+}
+a:focus-visible {
+outline: 2px solid var(--ink);
+outline-offset: 2px;
+border-radius: 2px;
+}
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+dl,
+dd {
+margin: 0;
+}
+ul {
+padding: 0;
+}
+.resume {
+max-width: 52rem;
+margin: 0 auto;
+padding: clamp(1.25rem, 4vw, 3rem) clamp(1rem, 4vw, 2.5rem) clamp(2rem, 6vw, 4rem);
+}
+.resume__nav,
+.resume__footer {
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+gap: 0.5rem 1.5rem;
+font-size: 0.9375rem;
+font-weight: 550;
+}
+.resume__nav {
+margin-bottom: clamp(1.5rem, 4vw, 2.5rem);
+}
+.resume__footer {
+margin-top: 3rem;
+padding-top: 1.25rem;
+border-top: 1px solid var(--rule);
+}
+.resume__name {
+font-size: clamp(2rem, 3vw + 1rem, 2.75rem);
+font-weight: 800;
+line-height: 1.1;
+letter-spacing: -0.02em;
+}
+.resume__headline {
+margin-top: 0.4rem;
+font-size: 1.0625rem;
+font-weight: 600;
+line-height: 1.4;
+text-wrap: balance;
+}
+.resume__contact {
+display: flex;
+flex-wrap: wrap;
+gap: 0.25rem 0;
+margin-top: 0.75rem;
+color: var(--ink-muted);
+font-size: 0.9375rem;
+list-style: none;
+}
+.resume__contact li:not(:last-child)::after {
+content: "·";
+margin: 0 0.6rem;
+color: var(--ink-muted);
+}
+.section {
+margin-top: 2.25rem;
+}
+.section__title {
+margin-bottom: 1rem;
+padding-bottom: 0.35rem;
+border-bottom: 1px solid var(--rule);
+color: var(--accent);
+font-size: 0.8125rem;
+font-weight: 750;
+letter-spacing: 0.09em;
+text-transform: uppercase;
+}
+.summary {
+text-wrap: pretty;
+}
+.job + .job {
+margin-top: 1.75rem;
+}
+.job__header,
+.role__header,
+.edu__header {
+display: flex;
+flex-wrap: wrap;
+align-items: baseline;
+justify-content: space-between;
+gap: 0 1rem;
+}
+.job__company {
+font-size: 1.0625rem;
+font-weight: 700;
+}
+.job__note {
+color: var(--ink-muted);
+font-weight: 450;
+}
+.job__location,
+.role__period,
+.edu__period {
+color: var(--ink-muted);
+font-size: 0.9375rem;
+font-variant-numeric: tabular-nums;
+white-space: nowrap;
+}
+.role {
+margin-top: 0.6rem;
+}
+.role + .role {
+margin-top: 1.1rem;
+}
+.role__title {
+font-size: 1rem;
+font-style: italic;
+font-weight: 600;
+}
+.role__highlights {
+margin-top: 0.4rem;
+padding-left: 1.15rem;
+}
+.role__highlights li {
+padding-left: 0.2rem;
+text-wrap: pretty;
+}
+.role__highlights li + li {
+margin-top: 0.3rem;
+}
+.role__highlights li::marker {
+color: var(--ink-muted);
+}
+.role__stack {
+margin-top: 0.5rem;
+color: var(--ink-muted);
+font-size: 0.875rem;
+}
+.role__stack-label {
+font-weight: 650;
+}
+.skills {
+display: grid;
+gap: 0.5rem;
+}
+.skills__group {
+display: grid;
+grid-template-columns: 12.5rem 1fr;
+gap: 0 1rem;
+}
+.skills dt {
+font-weight: 650;
+}
+.edu-list {
+display: grid;
+gap: 0.9rem;
+list-style: none;
+}
+.edu__institution {
+font-size: 1rem;
+font-weight: 700;
+}
+.edu__credential {
+margin-top: 0.1rem;
+}
+.edu__note {
+color: var(--ink-muted);
+}
+.languages {
+display: flex;
+flex-wrap: wrap;
+gap: 0.25rem 1.5rem;
+list-style: none;
+}
+.languages__name {
+font-weight: 650;
+}
+@media (max-width: 40rem) {
+.resume__contact {
+flex-direction: column;
+}
+.resume__contact li:not(:last-child)::after {
+content: none;
+}
+.skills__group {
+grid-template-columns: 1fr;
+}
+.job__location,
+.role__period,
+.edu__period {
+white-space: normal;
+}
+}
+@media print {
+:root {
+color-scheme: light;
+--bg: #fff;
+--ink: #000;
+--ink-muted: #333;
+--accent: #000;
+--rule: #999;
+}
+@page {
+margin: 14mm 16mm;
+}
+html {
+font-size: 9.5pt;
+}
+body {
+line-height: 1.4;
+}
+a {
+color: inherit;
+text-decoration: none;
+}
+.resume {
+max-width: none;
+padding: 0;
+}
+.resume__nav,
+.resume__footer {
+display: none;
+}
+.section {
+margin-top: 1.25rem;
+}
+.section__title {
+margin-bottom: 0.6rem;
+}
+.role,
+.edu,
+.skills__group {
+break-inside: avoid;
+}
+.job__header,
+.section__title {
+break-after: avoid;
+}
+}
+</style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Leonardo Horiba","url":"https://leonardohoriba.github.io/","jobTitle":"Software Engineer","worksFor":{"@type":"Organization","name":"SuperSim"},"homeLocation":{"@type":"Place","name":"Rio de Janeiro, Brazil"},"email":"mailto:leohoriba@gmail.com","sameAs":["https://www.linkedin.com/in/leonardohoriba/","https://github.com/leonardohoriba"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"Instituto Militar de Engenharia"},{"@type":"CollegeOrUniversity","name":"University of Ottawa"},{"@type":"CollegeOrUniversity","name":"University of São Paulo"}],"knowsLanguage":[{"@type":"Language","name":"Portuguese","alternateName":"pt"},{"@type":"Language","name":"English","alternateName":"en"},{"@type":"Language","name":"Spanish","alternateName":"es"}]}</script>
+</head>
+<body>
+<div class="resume"><nav class="resume__nav" aria-label="Site"><a href="/">← Back to the room</a><a href="https://drive.google.com/file/d/1N6Wxqt_UOn68qiFNWCeOSMNy7KexwHOD/view?usp=sharing" target="_blank" rel="noopener" aria-label="Open PDF (opens in a new tab)">Open PDF</a></nav><header class="resume__header"><h1 class="resume__name">Leonardo Horiba</h1><p class="resume__headline">Software Engineer — Backend (Java, Spring Boot) &amp; Applied AI (LLM Agents)</p><ul class="resume__contact" aria-label="Contact"><li>Rio de Janeiro, Brazil</li><li><a href="mailto:leohoriba@gmail.com">leohoriba@gmail.com</a></li><li><a href="https://www.linkedin.com/in/leonardohoriba/" rel="me">linkedin.com/in/leonardohoriba</a></li><li><a href="https://github.com/leonardohoriba" rel="me">github.com/leonardohoriba</a></li></ul></header><main><section class="section" aria-labelledby="summary"><h2 class="section__title" id="summary">Summary</h2><p class="summary">I'm a software engineer with 5+ years of building production systems in fintech. At SuperSim I lead the LLM chat agent that, together with the voice agent, cut human-handled customer communication from 100% to 5%, and I develop the Java and Spring Boot microservices behind the consumer-lending platform. My background is in data engineering (an S3 lakehouse, Airflow and BigQuery) and in market-data systems for a hedge fund.</p></section><section class="section" aria-labelledby="experience"><h2 class="section__title" id="experience">Experience</h2><article class="job"><header class="job__header"><h3 class="job__company">SuperSim <span class="job__note">— Brazilian consumer-lending fintech</span></h3><p class="job__location">São Paulo, Brazil</p></header><div class="role"><div class="role__header"><h4 class="role__title">Software Engineer</h4><p class="role__period">Jun 2025 – Present</p></div><ul class="role__highlights"><li>Reduced human-handled customer communication from 100% to 5% across all company brands and credit products by leading development of the LLM chat agent and co-building the voice agent (phone calls).</li><li>Designed the agent runtime in Java with Spring AI and custom orchestration: tool calling into lending, payments and CRM APIs, conversation state, RAG over the knowledge base, guardrails and PII redaction, human handoff.</li><li>Cut LLM cost per conversation by more than 5x with evaluation pipelines (golden sets, LLM-as-judge, regression runs) that validated cheaper models at equal quality, plus multi-provider routing across OpenAI, Anthropic Claude, Google Gemini and Amazon Bedrock with automatic fallback on latency spikes or outages.</li><li>Develop and maintain Spring Boot microservices for the lending platform (recurring-customers product): REST APIs, JMS on ActiveMQ Artemis, high-throughput PostgreSQL, Redis, Testcontainers, GitLab CI deploys to Nomad.</li><li>Built &quot;Message Analyzer&quot;, an LLM platform enabling AI analysis of 100% of customer communications (sentiment, compliance, CSAT drivers, fraud signals) with prompt templates, batch execution, audio transcription and a React UI feeding daily Superset dashboards.</li></ul><p class="role__stack"><span class="role__stack-label">Stack:</span> Java · Spring Boot · Spring AI · OpenAI · Anthropic Claude · Google Gemini · Amazon Bedrock · ActiveMQ Artemis · PostgreSQL · Redis · Testcontainers · GitLab CI · Nomad · React · Apache Superset</p></div><div class="role"><div class="role__header"><h4 class="role__title">Data Engineer</h4><p class="role__period">Mar 2024 – Jun 2025</p></div><ul class="role__highlights"><li>Implemented an S3 lakehouse with Apache Iceberg and Trino, enabling federated SQL across PostgreSQL databases and object storage without loading transactional systems.</li><li>Migrated more than 100 TB of application logs and historical tables to the lakehouse via Logstash, cutting storage cost for rarely accessed data while keeping SQL access through Trino.</li><li>Designed and operated Python/Airflow pipelines feeding the company data warehouse and anonymized third-party datasets.</li></ul><p class="role__stack"><span class="role__stack-label">Stack:</span> AWS S3 · Apache Iceberg · Trino · PostgreSQL · Logstash · Python · Apache Airflow</p></div></article><article class="job"><header class="job__header"><h3 class="job__company">Kapitalo Investimentos <span class="job__note">— Multi-strategy hedge fund</span></h3><p class="job__location">Rio de Janeiro, Brazil</p></header><div class="role"><div class="role__header"><h4 class="role__title">Quantitative Researcher</h4><p class="role__period">Jul 2023 – Feb 2024</p></div><ul class="role__highlights"><li>Built from scratch a macro monitoring platform covering 300+ instruments (global indices, commodities, FX, rates) in near real time, structuring vendor data into a curated PostgreSQL database that powered the desk's macro research (Python, Streamlit).</li><li>Designed a market-data ingestion layer that maximized daily Bloomberg, Refinitiv and FactSet API quotas and integrated the curated database with Excel workflows, cutting paid external data queries.</li></ul><p class="role__stack"><span class="role__stack-label">Stack:</span> Python · Streamlit · PostgreSQL · Bloomberg · Refinitiv · FactSet · Excel</p></div></article><article class="job"><header class="job__header"><h3 class="job__company">Stone <span class="job__note">— Payments fintech (Nasdaq: STNE)</span></h3><p class="job__location">São Paulo, Brazil</p></header><div class="role"><div class="role__header"><h4 class="role__title">Data Engineer</h4><p class="role__period">Mar 2022 – Jul 2023</p></div><ul class="role__highlights"><li>Built and maintained GCP/BigQuery pipelines with Airflow and Python delivering analyst-ready People Analytics datasets.</li><li>Reduced the payroll closing process from a month-long effort to a few hours by automating routines that encode complex business rules (taxes, leaves, vacation, benefits).</li></ul><p class="role__stack"><span class="role__stack-label">Stack:</span> GCP · BigQuery · Apache Airflow · Python</p></div></article><article class="job"><header class="job__header"><h3 class="job__company">Sinerlog <span class="job__note">— B2B transportation management system (TMS)</span></h3><p class="job__location">Brazil</p></header><div class="role"><div class="role__header"><h4 class="role__title">Software Engineer</h4><p class="role__period">Jun 2021 – Jan 2022</p></div><ul class="role__highlights"><li>Shipped early features for the TMS web platform (React.js), enabling logistics teams to track loads, routes and status in one workflow.</li></ul><p class="role__stack"><span class="role__stack-label">Stack:</span> React</p></div></article></section><section class="section" aria-labelledby="skills"><h2 class="section__title" id="skills">Skills</h2><dl class="skills"><div class="skills__group"><dt>Programming languages</dt><dd>Java, Python, SQL, TypeScript/JavaScript</dd></div><div class="skills__group"><dt>Backend</dt><dd>Spring Boot, Spring AI, Microservices, REST APIs, JMS/ActiveMQ, Hibernate/JPA, OAuth2, Testcontainers, React</dd></div><div class="skills__group"><dt>AI / LLM</dt><dd>LLM agents, Tool calling, RAG, Prompt engineering, Evals (golden sets, LLM-as-judge), Guardrails/PII, OpenAI, Anthropic Claude, Google Gemini, Amazon Bedrock, Speech-to-text/text-to-speech</dd></div><div class="skills__group"><dt>Data</dt><dd>Apache Airflow, Trino, Apache Iceberg, BigQuery, Logstash, Apache Superset, Streamlit, pandas</dd></div><div class="skills__group"><dt>Cloud / Infra</dt><dd>AWS (S3), GCP, PostgreSQL, Redis, Docker, GitLab CI/CD, Nomad, Consul, Vault, Grafana, Elasticsearch</dd></div></dl></section><section class="section" aria-labelledby="education"><h2 class="section__title" id="education">Education</h2><ul class="edu-list"><li class="edu"><div class="edu__header"><h3 class="edu__institution">Instituto Militar de Engenharia (IME)</h3><p class="edu__period">2019 – 2023</p></div><p class="edu__credential">B.Eng., Computer Engineering<span class="edu__note"> · Admission through a highly selective national exam</span></p></li><li class="edu"><div class="edu__header"><h3 class="edu__institution">University of Ottawa</h3><p class="edu__period">Aug – Dec 2022</p></div><p class="edu__credential">Research Student, Computer Engineering<span class="edu__note"> · Cloud robotics and telemetry</span></p></li><li class="edu"><div class="edu__header"><h3 class="edu__institution">University of São Paulo (USP/Esalq)</h3><p class="edu__period">2024 – 2025</p></div><p class="edu__credential">Postgraduate Specialization (MBA), Data Science and Analytics</p></li></ul></section><section class="section" aria-labelledby="languages"><h2 class="section__title" id="languages">Languages</h2><ul class="languages"><li><span class="languages__name">Portuguese</span> (native)</li><li><span class="languages__name">English</span> (full professional)</li><li><span class="languages__name">Spanish</span> (professional working)</li></ul></section></main><footer class="resume__footer"><a href="/">← Back to the room</a><a href="https://drive.google.com/file/d/1N6Wxqt_UOn68qiFNWCeOSMNy7KexwHOD/view?usp=sharing" target="_blank" rel="noopener" aria-label="Open PDF (opens in a new tab)">Open PDF</a></footer></div>
+</body>
+</html>
